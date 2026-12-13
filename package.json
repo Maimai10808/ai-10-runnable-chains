@@ -1,0 +1,41 @@
+{
+  "name": "ai-10-runnable-chains",
+  "version": "1.0.0",
+  "private": true,
+  "description": "用停车预约客服工单学习 LangChain Runnable、LCEL 与会话历史",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "scripts": {
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "tsc --noEmit",
+    "build": "tsc",
+    "test": "tsx --test tests/*.test.ts",
+    "demo": "tsx src/demo.ts",
+    "compare": "tsx src/examples/01-compare.ts",
+    "map": "tsx src/examples/02-map.ts",
+    "route": "tsx src/examples/03-routing.ts",
+    "batch": "tsx src/examples/04-batch.ts",
+    "stream": "tsx src/examples/05-stream.ts",
+    "workflow": "tsx src/examples/06-workflow.ts",
+    "history": "tsx src/examples/07-history.ts",
+    "probe": "tsx src/probe.ts",
+    "live": "tsx src/examples/08-live.ts",
+    "live:history": "tsx src/examples/08-live.ts history"
+  },
+  "dependencies": {
+    "@langchain/core": "1.5.2",
+    "@langchain/openai": "1.8.6",
+    "dotenv": "18.0.10",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.4",
+    "prettier": "3.10.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  }
+}
